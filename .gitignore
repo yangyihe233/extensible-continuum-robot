@@ -1,0 +1,16 @@
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+
+# Generated outputs
+animation.gif
+*.eps
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
